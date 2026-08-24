@@ -1,6 +1,7 @@
 ---
 tipo: mapa
 dominio: general
+estado: revisado
 ---
 
 # 🗺️ Mapa de Ingeniería de Software
@@ -21,9 +22,7 @@ flowchart TD
     SOFTWARE --> SECURITY[Seguridad]
     SOFTWARE --> AI[Inteligencia Artificial]
 
-    WEB --> HTTP[HTTP]
-    WEB --> DNS[DNS]
-    WEB --> TCP[TCP]
+    WEB --> WEBFOUND[Fundamentos de comunicación web]
 
     BACKEND --> API[API]
     BACKEND --> AUTH[Autenticación]
@@ -48,6 +47,54 @@ flowchart TD
     AI --> RAG[RAG]
     AI --> AGENTS[Agentes IA]
 ```
+
+## Módulo actual — Fundamentos de comunicación web
+
+Este diagrama muestra dependencias pedagógicas, no una captura literal de todas las capas de red. Todos sus nodos de contenido ya tienen una nota navegable en la lista inferior.
+
+```mermaid
+flowchart LR
+    PROBLEM[Dos sistemas necesitan comunicarse]
+    CLIENT[Cliente y servidor]
+    IP[IP]
+    PORT[Puerto]
+    DNS[DNS]
+    TCP[TCP]
+    HTTP[HTTP]
+    MESSAGE[Request y Response]
+    STRUCTURE[Headers y Body]
+    SEMANTICS[HTTP Methods y Status Codes]
+    TLS[TLS]
+    HTTPS[HTTPS]
+    API[API]
+
+    PROBLEM --> CLIENT
+    CLIENT --> IP
+    IP --> PORT
+    IP --> DNS
+    PORT --> TCP
+    DNS -.->|si se usa un nombre| TCP
+    TCP --> HTTP
+    HTTP --> MESSAGE
+    MESSAGE --> STRUCTURE
+    MESSAGE --> SEMANTICS
+    HTTP -.->|después se estudia| TLS
+    TLS --> HTTPS
+    HTTPS -.->|siguiente módulo| API
+
+    classDef existing fill:#ecfdf5,stroke:#047857,stroke-width:2px,color:#022c22
+
+    class PROBLEM,CLIENT,IP,PORT,DNS,TCP,HTTP,MESSAGE,STRUCTURE,SEMANTICS,TLS,HTTPS,API existing
+```
+
+### Navegación disponible
+
+- Problema: [[Problema - Dos sistemas necesitan comunicarse]].
+- Roles y localización: [[Cliente y servidor]], [[IP]], [[Puerto]] y [[DNS]].
+- Transporte y seguridad: [[TCP]], [[TLS]] y [[HTTPS]].
+- Protocolo y mensajes: [[HTTP]], [[Request]], [[Response]], [[Headers]], [[Body]], [[HTTP Methods]] y [[Status Codes]].
+- Continuación hacia backend: [[API]], [[Endpoint]] y [[API REST]].
+- Ruta completa: [[Ruta - APIs y Comunicación]].
 
 ## Regla del mapa
 

@@ -33,23 +33,34 @@ Implementación
 
 - [[Ruta - APIs y Comunicación]]
 
-## 🧩 Primer módulo
+## 🧩 Primer módulo — Fundamentos de comunicación web
 
-- [[API]]
-- [[API REST]]
-- [[Webhook]]
+- [[Problema - Dos sistemas necesitan comunicarse]]
+- [[Cliente y servidor|Cliente/Servidor]]
+- [[IP]]
+- [[Puerto]]
+- [[DNS]]
+- [[TCP]]
 - [[HTTP]]
-- [[Endpoint]]
 - [[Request]]
 - [[Response]]
-- [[HTTP Methods]]
-- [[Status Codes]]
 - [[Headers]]
 - [[Body]]
+- [[HTTP Methods]]
+- [[Status Codes]]
+- [[TLS]]
+- [[HTTPS]]
+
+## 🧩 Continuación — APIs y eventos
+
+- [[API]]
+- [[Endpoint]]
+- [[API REST]]
 - [[Event]]
 - [[Payload]]
-- [[Idempotencia]]
 - [[Polling]]
+- [[Webhook]]
+- [[Idempotencia]]
 - [[WebSocket]]
 
 ## 🧪 Laboratorios

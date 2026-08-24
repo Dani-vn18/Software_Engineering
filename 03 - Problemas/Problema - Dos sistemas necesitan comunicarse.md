@@ -1,6 +1,8 @@
 ---
 tipo: problema
-dominio: backend
+dominio: internet-y-redes
+nivel: fundamental
+estado: semilla
 ---
 
 # Problema — Dos sistemas necesitan comunicarse
@@ -18,13 +20,30 @@ Crear una forma organizada, estable y segura para intercambiar información.
 ```mermaid
 flowchart LR
     PROBLEM[Dos sistemas necesitan comunicarse]
-    --> API[API]
-    --> REST[API REST]
-    --> ENDPOINT[Endpoint]
+    ROLES[Cliente y servidor]
+    LOCATION[IP y puerto; DNS si se usa un nombre]
+    TRANSPORT[TCP]
+    WEB[HTTP]
+    SECURITY[TLS y HTTPS]
+    API[API]
+
+    PROBLEM --> ROLES
+    ROLES --> LOCATION
+    LOCATION --> TRANSPORT
+    TRANSPORT --> WEB
+    WEB --> SECURITY
+    SECURITY --> API
 ```
 
 ## Relacionados
 
+- [[Cliente y servidor]]
+- [[IP]]
+- [[Puerto]]
+- [[DNS]]
+- [[TCP]]
+- [[TLS]]
+- [[HTTPS]]
 - [[API]]
 - [[API REST]]
 - [[Endpoint]]
