@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "b57dd389edaee11a",
+    "type": "split",
+    "children": [
+      {
+        "id": "746545ded53c0e64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c370802d068ca73b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 - Conceptos/API.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "API"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "99f85efe2041fe2a",
+    "type": "split",
+    "children": [
+      {
+        "id": "7890091b3e5f7b91",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "050909c34578e96b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "59236cb28d01c83a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "dcdb472f27e0c080",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b549b67a7bd56c2d",
+    "type": "split",
+    "children": [
+      {
+        "id": "7e4e94aa305446ca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "269603af6addc5bb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "06 - Laboratorios/Laboratorio - API REST con FastAPI.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "ae694d3aab012e2c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "06 - Laboratorios/Laboratorio - API REST con FastAPI.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "c080b500460633f5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "27acac136ecc3805",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "c0cbaf6a86924b79",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "06 - Laboratorios/Laboratorio - API REST con FastAPI.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "c370802d068ca73b",
+  "lastOpenFiles": [
+    "01 - Mapas/Mapa - Ingeniería de Software.md",
+    "00 - Home/Ingeniería de Software.md",
+    "06 - Laboratorios/Laboratorio - API REST con FastAPI.md",
+    "03 - Problemas/Problema - Dos sistemas necesitan comunicarse.md",
+    "02 - Conceptos/API.md",
+    "02 - Conceptos/Webhook.md",
+    "02 - Conceptos/WebSocket.md",
+    "README.md",
+    "Sin título.base",
+    "99 - Templates/Template - Tecnología.md",
+    "99 - Templates/Template - Concepto.md",
+    "07 - Rutas de Aprendizaje/Ruta - APIs y Comunicación.md",
+    "06 - Laboratorios/Laboratorio - Webhook con FastAPI.md",
+    "03 - Problemas/Problema - Necesito saber cuándo ocurre algo.md",
+    "02 - Conceptos/Body.md",
+    "02 - Conceptos/API REST.md"
+  ]
+}
