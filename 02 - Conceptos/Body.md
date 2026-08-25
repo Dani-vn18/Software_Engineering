@@ -7,11 +7,11 @@ prerrequisitos:
   - "[[HTTP]]"
   - "[[Request]]"
   - "[[Response]]"
+  - "[[HTTP Methods]]"
+  - "[[Status Codes]]"
   - "[[Headers]]"
 relacionados:
   - "[[Payload]]"
-  - "[[HTTP Methods]]"
-  - "[[Status Codes]]"
   - "[[HTTPS]]"
 ---
 
@@ -107,12 +107,12 @@ El contenido permite contratos ricos, pero introduce costes de serialización, v
 
 ## 🔗 Prerrequisitos y relacionados
 
-**Prerrequisitos:** [[HTTP]], [[Request]], [[Response]] y [[Headers]].
+**Prerrequisitos:** [[HTTP]], [[Request]], [[Response]], [[HTTP Methods]], [[Status Codes]] y [[Headers]].
 
-**Relacionados:** [[Payload]], [[HTTP Methods]], [[Status Codes]], [[TLS]] y [[HTTPS]].
+**Relacionados:** [[Payload]], [[TLS]] y [[HTTPS]].
 
 ## 🧭 Qué aprender después
 
-1. [[HTTP Methods]]
-2. [[Status Codes]]
-3. [[TLS]]
+1. [[TLS]]
+2. [[HTTPS]]
+3. [[Cookies]]

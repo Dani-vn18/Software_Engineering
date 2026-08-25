@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "05 - Tecnologías/IP.md",
+                "file": "06 - Laboratorios/Laboratorio - Webhook con FastAPI.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IP"
+              "title": "Laboratorio - Webhook con FastAPI"
             }
           }
         ]
@@ -190,6 +190,13 @@
   },
   "active": "c370802d068ca73b",
   "lastOpenFiles": [
+    "02 - Conceptos/Webhook.md",
+    "02 - Conceptos/WebSocket.md",
+    "02 - Conceptos/HTTP Methods.md",
+    "02 - Conceptos/Endpoint.md",
+    "02 - Conceptos/Event.md",
+    "05 - Tecnologías/IP.md",
+    "02 - Conceptos/Cliente y servidor.md",
     "02 - Conceptos/Puerto.md",
     "02 - Conceptos/Polling.md",
     "02 - Conceptos/API.md",
@@ -197,13 +204,9 @@
     "00 - Home/Ingeniería de Software.md",
     "05 - Tecnologías/TCP.md",
     "05 - Tecnologías/DNS.md",
-    "05 - Tecnologías/IP.md",
-    "02 - Conceptos/Cliente y servidor.md",
     "05 - Tecnologías",
     "06 - Laboratorios/Laboratorio - API REST con FastAPI.md",
     "03 - Problemas/Problema - Dos sistemas necesitan comunicarse.md",
-    "02 - Conceptos/Webhook.md",
-    "02 - Conceptos/WebSocket.md",
     "README.md",
     "Sin título.base",
     "99 - Templates/Template - Tecnología.md",

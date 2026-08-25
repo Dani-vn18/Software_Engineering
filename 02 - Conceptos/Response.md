@@ -7,9 +7,11 @@ prerrequisitos:
   - "[[HTTP]]"
   - "[[Request]]"
 relacionados:
+  - "[[HTTP Methods]]"
   - "[[Status Codes]]"
   - "[[Headers]]"
   - "[[Body]]"
+  - "[[Cookies]]"
   - "[[HTTPS]]"
 ---
 
@@ -101,10 +103,10 @@ Una response puede indicar aceptación sin finalización, como `202 Accepted`. P
 
 **Prerrequisitos:** [[HTTP]] y [[Request]].
 
-**Relacionados:** [[Status Codes]], [[Headers]], [[Body]], [[HTTPS]], [[API REST]] y [[Webhook]].
+**Relacionados:** [[HTTP Methods]], [[Status Codes]], [[Headers]], [[Body]], [[Cookies]], [[HTTPS]], [[API REST]] y [[Webhook]].
 
 ## 🧭 Qué aprender después
 
-1. [[Headers]]
-2. [[Body]]
-3. [[Status Codes]]
+1. [[HTTP Methods]]
+2. [[Status Codes]]
+3. [[Headers]]

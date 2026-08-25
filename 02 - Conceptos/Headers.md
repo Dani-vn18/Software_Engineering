@@ -7,10 +7,12 @@ prerrequisitos:
   - "[[HTTP]]"
   - "[[Request]]"
   - "[[Response]]"
-relacionados:
-  - "[[Body]]"
   - "[[HTTP Methods]]"
   - "[[Status Codes]]"
+relacionados:
+  - "[[Body]]"
+  - "[[Cookies]]"
+  - "[[Sessions]]"
   - "[[HTTPS]]"
 ---
 
@@ -41,6 +43,7 @@ Un header puede:
 - condicionar una operación: `If-None-Match: "abc"`;
 - transportar credenciales: `Authorization: Bearer ...`;
 - controlar caché: `Cache-Control: no-store`;
+- intercambiar [[Cookies|cookies]] mediante `Set-Cookie` y `Cookie`;
 - indicar ubicación: `Location: /orders/781`.
 
 No todos son simples metadatos descriptivos: algunos cambian cómo debe procesarse la [[Request]] o interpretarse la [[Response]]. Los nombres no distinguen mayúsculas de minúsculas —son **case-insensitive**—, pero las reglas del valor dependen de cada field.
@@ -81,6 +84,7 @@ En [[HTTPS]], los headers HTTP quedan protegidos una vez establecido el canal se
 - No guardar contenido grande o estructuras de negocio completas en headers.
 - No inventar un header si el protocolo ya define uno con la semántica necesaria.
 - No asumir que todos los headers pueden combinarse o repetirse de la misma forma.
+- No combinar varias líneas `Set-Cookie` como si fueran una lista común; este field tiene reglas especiales.
 - No registrar indiscriminadamente `Authorization`, cookies u otros valores sensibles.
 - No confiar en un header enviado por el cliente sin validarlo según el límite de confianza de la arquitectura.
 
@@ -105,14 +109,16 @@ Los headers hacen extensible a HTTP, pero aumentan el tamaño de cada mensaje y 
 
 > **“`Content-Type` describe siempre lo que el receptor pidió.”** Describe el contenido enviado; `Accept` expresa una preferencia del cliente.
 
+> **“Una cookie viaja dentro del body.”** El servidor la establece con `Set-Cookie` en la response y el navegador la devuelve con `Cookie` en requests que coinciden con su alcance.
+
 ## 🔗 Prerrequisitos y relacionados
 
-**Prerrequisitos:** [[HTTP]], [[Request]] y [[Response]].
+**Prerrequisitos:** [[HTTP]], [[Request]], [[Response]], [[HTTP Methods]] y [[Status Codes]].
 
-**Relacionados:** [[Body]], [[HTTP Methods]], [[Status Codes]], [[HTTPS]] y [[API REST]].
+**Relacionados:** [[Body]], [[Cookies]], [[Sessions]], [[HTTPS]] y [[API REST]].
 
 ## 🧭 Qué aprender después
 
 1. [[Body]]
-2. [[HTTP Methods]]
-3. [[Status Codes]]
+2. [[HTTPS]]
+3. [[Cookies]]

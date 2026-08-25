@@ -1,14 +1,16 @@
 ---
 tipo: concepto
-dominio: internet-y-redes
+dominio: backend
 nivel: basico
 estado: revisado
 prerrequisitos:
   - "[[HTTP]]"
   - "[[Request]]"
-relacionados:
   - "[[Response]]"
+relacionados:
   - "[[Status Codes]]"
+  - "[[Headers]]"
+  - "[[Body]]"
   - "[[Idempotencia]]"
   - "[[Endpoint]]"
   - "[[API REST]]"
@@ -40,13 +42,15 @@ Ese token es el **HTTP request method**, habitualmente “HTTP method”. Los no
 | HEAD | Igual que GET, pero sin transferir contenido de respuesta | Sí | Sí |
 | POST | Pedir al recurso que procese el contenido según su propia semántica | No | No por defecto |
 | PUT | Reemplazar las representaciones actuales del recurso objetivo con el contenido enviado | No | Sí |
-| PATCH | Aplicar modificaciones parciales definidas por el formato del patch | No | Depende del contrato |
-| DELETE | Eliminar las representaciones actuales del recurso objetivo | No | Sí |
+| PATCH | Aplicar los cambios descritos por un patch document | No | No por definición |
+| DELETE | Solicitar que se elimine la asociación entre el recurso objetivo y su funcionalidad actual | No | Sí |
 | OPTIONS | Consultar opciones de comunicación del recurso o servidor | Sí | Sí |
 
 **Safe** significa que el cliente no solicita un cambio de estado; pueden existir efectos secundarios operativos como logging. **Idempotente** significa que repetir requests idénticas tiene el mismo efecto pretendido que hacer una sola, aunque las responses puedan diferir.
 
 POST no significa “crear”. La creación es uno de sus usos posibles. También puede iniciar procesamiento, ejecutar una acción o agregar datos según la semántica del recurso.
+
+PATCH no es idempotente por definición, aunque un formato y contrato concretos pueden permitir emitir una request PATCH de manera idempotente. Esa garantía debe diseñarse y documentarse; no se deduce del nombre del método.
 
 ## 🔬 ¿Qué ocurre realmente?
 
@@ -93,7 +97,7 @@ Request = método + objetivo + headers + contenido opcional
 | Método estándar preciso | Interoperabilidad y comportamiento predecible | Exige modelar bien recurso y operación |
 | POST para acción específica | Flexible cuando no existe otra semántica estándar | Menos información para caches y reintentos automáticos |
 | PUT idempotente | Reintentos más razonables y estado objetivo explícito | Puede requerir enviar una representación completa |
-| PATCH | Reduce datos para cambios parciales | El formato del patch y su idempotencia deben acordarse |
+| PATCH | Puede expresar cambios parciales sin reenviar una representación completa | El formato, las precondiciones y una posible idempotencia deben acordarse |
 
 ## ❌ Errores conceptuales frecuentes
 
@@ -105,16 +109,18 @@ Request = método + objetivo + headers + contenido opcional
 
 > **“DELETE debe fallar la segunda vez.”** Puede responder diferente, pero repetir la intención no debería producir un efecto adicional distinto.
 
-> **“El método protege el recurso.”** Autenticación y autorización son controles separados.
+> **“DELETE garantiza que los datos físicos desaparecieron.”** HTTP solicita retirar la asociación del recurso objetivo con su funcionalidad actual; archivado, retención y borrado físico pertenecen a la implementación y a sus políticas.
+
+> **“El método protege el recurso.”** Autenticación —comprobar una identidad— y autorización —decidir qué puede hacer— son controles separados de la semántica del método.
 
 ## 🔗 Prerrequisitos y relacionados
 
-**Prerrequisitos:** [[HTTP]] y [[Request]].
+**Prerrequisitos:** [[HTTP]], [[Request]] y [[Response]].
 
-**Relacionados:** [[Response]], [[Status Codes]], [[Headers]], [[Body]], [[Idempotencia]], [[Endpoint]] y [[API REST]].
+**Relacionados:** [[Status Codes]], [[Headers]], [[Body]], [[Idempotencia]], [[Endpoint]] y [[API REST]].
 
 ## 🧭 Qué aprender después
 
 1. [[Status Codes]]
-2. [[TLS]]
-3. [[HTTPS]]
+2. [[Headers]]
+3. [[Body]]

@@ -1,16 +1,17 @@
 ---
 tipo: concepto
-dominio: internet-y-redes
+dominio: backend
 nivel: basico
 estado: revisado
 prerrequisitos:
   - "[[HTTP]]"
   - "[[Request]]"
   - "[[Response]]"
-relacionados:
   - "[[HTTP Methods]]"
+relacionados:
   - "[[Headers]]"
   - "[[Body]]"
+  - "[[Sessions]]"
   - "[[API REST]]"
 ---
 
@@ -49,7 +50,7 @@ Ejemplos importantes:
 - `202 Accepted`: se aceptó procesamiento, pero todavía no terminó.
 - `204 No Content`: éxito sin contenido de respuesta.
 - `400 Bad Request`: el servidor no puede procesar la request por sintaxis, delimitación del mensaje u otra forma inválida.
-- `401 Unauthorized`: faltan credenciales de autenticación válidas; el nombre histórico puede confundir.
+- `401 Unauthorized`: faltan credenciales de autenticación válidas; la response debe incluir al menos un desafío `WWW-Authenticate` aplicable.
 - `403 Forbidden`: el servidor entendió la request, pero se niega a cumplirla; autenticarse de nuevo no necesariamente ayuda.
 - `404 Not Found`: no se encontró una representación actual o el servidor no desea revelar que existe.
 - `500 Internal Server Error`: una condición inesperada impidió completar la request.
@@ -113,14 +114,16 @@ Los status codes son extensibles, pero un cliente desconocido solo puede confiar
 
 > **“El status code reemplaza el contrato de errores.”** Resume el resultado HTTP; el contenido puede aportar información segura y accionable.
 
+> **“Una sesión vencida siempre corresponde a un status code único.”** HTTP no define el ciclo de vida de [[Sessions|una sesión]]. Si faltan credenciales válidas para un esquema de autenticación HTTP corresponde `401`; `403` significa que el servidor entendió la request pero se niega a cumplirla. Una aplicación web también puede definir una redirección u otra respuesta coherente con su contrato.
+
 ## 🔗 Prerrequisitos y relacionados
 
-**Prerrequisitos:** [[HTTP]], [[Request]] y [[Response]].
+**Prerrequisitos:** [[HTTP]], [[Request]], [[Response]] y [[HTTP Methods]].
 
-**Relacionados:** [[HTTP Methods]], [[Headers]], [[Body]], [[API REST]] y [[Webhook]].
+**Relacionados:** [[Headers]], [[Body]], [[Sessions]], [[API REST]] y [[Webhook]].
 
 ## 🧭 Qué aprender después
 
-1. [[TLS]]
-2. [[HTTPS]]
-3. [[API]]
+1. [[Headers]]
+2. [[Body]]
+3. [[TLS]]

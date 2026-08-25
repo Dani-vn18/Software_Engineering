@@ -10,6 +10,8 @@ relacionados:
   - "[[Headers]]"
   - "[[Body]]"
   - "[[HTTP Methods]]"
+  - "[[Cookies]]"
+  - "[[Sessions]]"
   - "[[HTTPS]]"
 ---
 
@@ -25,7 +27,7 @@ El servidor necesita saber qué pretende el cliente, sobre qué destino actúa y
 
 ## 💡 Idea antes del nombre técnico
 
-El cliente prepara una petición autocontenida: indica una intención, identifica el objetivo dentro del servidor y agrega contexto o contenido cuando hace falta.
+El cliente prepara un mensaje estructurado: indica una intención, identifica el objetivo dentro del servidor y agrega contexto o contenido cuando hace falta. La request puede ser independiente o referenciar estado explícito, por ejemplo mediante un identificador de [[Sessions|sesión]].
 
 ## 🏷️ Nombre técnico
 
@@ -89,7 +91,7 @@ Con [[HTTPS]], la request conserva su semántica y viaja protegida en tránsito.
 | Datos en el request target | Son apropiados para identificación y consulta | Pueden quedar expuestos en logs y tienen límites prácticos |
 | Mensajería asíncrona | Desacopla disponibilidad y tiempo de procesamiento | Añade infraestructura y otra semántica de entrega |
 
-Una request puede ser reenviada por el cliente o por infraestructura. Si el resultado quedó ambiguo, la seguridad del reintento depende de la semántica del método y de la [[Idempotencia]] de la operación.
+Una request puede ser reenviada por el cliente o por infraestructura. Si el resultado quedó ambiguo, hay que saber si repetirla produciría un efecto adicional; esa propiedad se llama [[Idempotencia]] y depende también de la semántica del método.
 
 ## ❌ Errores conceptuales frecuentes
 
@@ -105,10 +107,10 @@ Una request puede ser reenviada por el cliente o por infraestructura. Si el resu
 
 **Prerrequisito:** [[HTTP]].
 
-**Relacionados:** [[Response]], [[Headers]], [[Body]], [[HTTP Methods]], [[HTTPS]], [[Endpoint]] y [[Idempotencia]].
+**Relacionados:** [[Response]], [[Headers]], [[Body]], [[HTTP Methods]], [[Cookies]], [[Sessions]], [[HTTPS]], [[Endpoint]] e [[Idempotencia]].
 
 ## 🧭 Qué aprender después
 
 1. [[Response]]
-2. [[Headers]]
-3. [[Body]]
+2. [[HTTP Methods]]
+3. [[Headers]]

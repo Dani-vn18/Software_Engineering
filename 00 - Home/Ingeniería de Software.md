@@ -44,12 +44,14 @@ Implementación
 - [[HTTP]]
 - [[Request]]
 - [[Response]]
-- [[Headers]]
-- [[Body]]
 - [[HTTP Methods]]
 - [[Status Codes]]
+- [[Headers]]
+- [[Body]]
 - [[TLS]]
 - [[HTTPS]]
+- [[Cookies]]
+- [[Sessions]]
 
 ## 🧩 Continuación — APIs y eventos
 

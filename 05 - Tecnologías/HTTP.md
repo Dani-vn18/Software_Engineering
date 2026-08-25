@@ -19,6 +19,8 @@ relacionados:
   - "[[Status Codes]]"
   - "[[TLS]]"
   - "[[HTTPS]]"
+  - "[[Cookies]]"
+  - "[[Sessions]]"
 ---
 
 # HTTP
@@ -70,9 +72,9 @@ Content-Type: application/json
 {"id": 42, "name": "Ana"}
 ```
 
-El método comunica la intención general; el objetivo identifica el recurso dentro del servidor; los headers transportan metadatos; el body lleva contenido cuando existe; el status code resume el resultado.
+El método comunica la intención general; el objetivo identifica el recurso dentro del servidor; los headers aportan control, contexto y metadata; el body lleva contenido cuando existe; el status code resume el resultado.
 
-HTTP se considera **stateless** respecto a la semántica de cada solicitud: el protocolo no exige conservar una sesión de aplicación entre requests. Una aplicación sí puede mantener estado mediante mecanismos adicionales.
+HTTP se considera **stateless** respecto a la semántica de cada solicitud: el protocolo no exige conservar una sesión de aplicación entre requests. Una aplicación sí puede mantener estado explícito mediante mecanismos como [[Cookies]] y [[Sessions]], sin convertirlos en una propiedad implícita del protocolo.
 
 ### Versiones y transporte
 
@@ -138,10 +140,11 @@ La independencia entre solicitudes facilita escalamiento y recuperación, pero e
 
 **Prerrequisitos:** [[Cliente y servidor]] y, para HTTP/1.1 o HTTP/2 en esta ruta, [[TCP]].
 
-**Relacionados:** [[Request]], [[Response]], [[Headers]], [[Body]], [[HTTP Methods]], [[Status Codes]], [[TLS]], [[HTTPS]], [[API]] y [[API REST]].
+**Relacionados:** [[Request]], [[Response]], [[Headers]], [[Body]], [[HTTP Methods]], [[Status Codes]], [[TLS]], [[HTTPS]], [[Cookies]], [[Sessions]], [[API]] y [[API REST]].
 
 ## 🧭 Qué aprender después
 
 1. [[Request]] y [[Response]]
-2. [[Headers]] y [[Body]]
-3. [[TLS]] y [[HTTPS]]
+2. [[HTTP Methods]] y [[Status Codes]]
+3. [[Headers]] y [[Body]]
+4. [[TLS]], [[HTTPS]], [[Cookies]] y [[Sessions]]
